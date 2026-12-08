@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-08T21:20:00Z",
+  "updatedAt": "2026-12-08T21:37:00Z",
   "auctions": [
+    {
+      "url": "https://www.klaravik.se/auktion/produkt/3344386-traktor/",
+      "title": "Traktor Case IH 5130 Maxxum 4WD med vikplog",
+      "platform": "Klaravik",
+      "currentBidText": "99 000 SEK",
+      "currentBidNum": 99000,
+      "endsAtISO": "2026-12-09T12:33:00+01:00",
+      "fetchedAt": "2026-12-08T21:37:00Z"
+    },
     {
       "url": "https://www.blinto.se/auction/HUDDIG-960-284071-216488/",
       "title": "Traktorgrävare HUDDIG 960",
