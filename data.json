@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:52:00Z",
+  "updatedAt": "2026-12-09T17:08:26Z",
   "auctions": [
     {
       "url": "https://www.blinto.se/auction/HUDDIG-960-284071-216488/",
@@ -8,7 +8,7 @@
       "currentBidText": "51 000 SEK",
       "currentBidNum": 51000,
       "endsAtISO": "2026-12-14T10:58:00+01:00",
-      "fetchedAt": "2026-12-09T15:52:00Z"
+      "fetchedAt": "2026-12-09T17:08:26Z"
     }
   ],
   "archived": [
