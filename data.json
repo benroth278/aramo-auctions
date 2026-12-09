@@ -1,26 +1,27 @@
 {
-  "updatedAt": "2026-12-08T21:37:00Z",
+  "updatedAt": "2026-12-09T15:52:00Z",
   "auctions": [
-    {
-      "url": "https://www.klaravik.se/auktion/produkt/3344386-traktor/",
-      "title": "Traktor Case IH 5130 Maxxum 4WD med vikplog",
-      "platform": "Klaravik",
-      "currentBidText": "99 000 SEK",
-      "currentBidNum": 99000,
-      "endsAtISO": "2026-12-09T12:33:00+01:00",
-      "fetchedAt": "2026-12-08T21:37:00Z"
-    },
     {
       "url": "https://www.blinto.se/auction/HUDDIG-960-284071-216488/",
       "title": "Traktorgrävare HUDDIG 960",
       "platform": "Blinto",
-      "currentBidText": "35 000 SEK",
-      "currentBidNum": 35000,
+      "currentBidText": "51 000 SEK",
+      "currentBidNum": 51000,
       "endsAtISO": "2026-12-14T10:58:00+01:00",
-      "fetchedAt": "2026-12-08T21:20:00Z"
+      "fetchedAt": "2026-12-09T15:52:00Z"
     }
   ],
   "archived": [
+    {
+      "url": "https://www.klaravik.se/auktion/produkt/3344386-traktor/",
+      "title": "Traktor Case IH 5130 Maxxum 4WD med vikplog",
+      "platform": "Klaravik",
+      "currentBidText": "103 000 SEK",
+      "currentBidNum": 103000,
+      "endsAtISO": "2026-12-09T12:33:00+01:00",
+      "fetchedAt": "2026-12-09T15:52:00Z",
+      "finalBidText": "103 000 SEK (reservationspris ej uppnått)"
+    },
     {
       "url": "https://www.blinto.se/auction/MV-TAN-3-1P-268538-197850/",
       "title": "Maskintrailer M&V TAN 3-1P",
