@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:46:28Z",
+  "updatedAt": "2026-12-10T19:48:31Z",
   "auctions": [
     {
       "url": "https://www.blinto.se/auction/HUDDIG-960-284071-216488/",
@@ -8,7 +8,7 @@
       "currentBidText": "57 000 SEK",
       "currentBidNum": 57000,
       "endsAtISO": "2026-12-14T10:58:00+01:00",
-      "fetchedAt": "2026-12-10T10:46:28Z"
+      "fetchedAt": "2026-12-10T19:48:31Z"
     }
   ],
   "archived": [
@@ -19,8 +19,9 @@
       "currentBidText": "120 000 SEK",
       "currentBidNum": 120000,
       "endsAtISO": "2026-12-09T12:33:00+01:00",
-      "fetchedAt": "2026-12-10T10:43:40Z",
-      "finalBidText": "120 000 SEK (reservationspris ej uppnått)"
+      "fetchedAt": "2026-12-10T19:48:31Z",
+      "finalBidText": "120 000 SEK (reservationspris ej uppnått)",
+      "finalVerified": true
     },
     {
       "url": "https://www.blinto.se/auction/MV-TAN-3-1P-268538-197850/",
