@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:08:26Z",
+  "updatedAt": "2026-12-10T10:43:40Z",
   "auctions": [
     {
       "url": "https://www.blinto.se/auction/HUDDIG-960-284071-216488/",
@@ -16,11 +16,11 @@
       "url": "https://www.klaravik.se/auktion/produkt/3344386-traktor/",
       "title": "Traktor Case IH 5130 Maxxum 4WD med vikplog",
       "platform": "Klaravik",
-      "currentBidText": "103 000 SEK",
-      "currentBidNum": 103000,
+      "currentBidText": "120 000 SEK",
+      "currentBidNum": 120000,
       "endsAtISO": "2026-12-09T12:33:00+01:00",
-      "fetchedAt": "2026-12-09T15:52:00Z",
-      "finalBidText": "103 000 SEK (reservationspris ej uppnått)"
+      "fetchedAt": "2026-12-10T10:43:40Z",
+      "finalBidText": "120 000 SEK (reservationspris ej uppnått)"
     },
     {
       "url": "https://www.blinto.se/auction/MV-TAN-3-1P-268538-197850/",
