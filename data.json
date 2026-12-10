@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T10:43:40Z",
+  "updatedAt": "2026-12-10T10:46:28Z",
   "auctions": [
     {
       "url": "https://www.blinto.se/auction/HUDDIG-960-284071-216488/",
       "title": "Traktorgrävare HUDDIG 960",
       "platform": "Blinto",
-      "currentBidText": "51 000 SEK",
-      "currentBidNum": 51000,
+      "currentBidText": "57 000 SEK",
+      "currentBidNum": 57000,
       "endsAtISO": "2026-12-14T10:58:00+01:00",
-      "fetchedAt": "2026-12-09T17:08:26Z"
+      "fetchedAt": "2026-12-10T10:46:28Z"
     }
   ],
   "archived": [
